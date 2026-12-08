@@ -25,3 +25,6 @@ desktop.ini
 
 # WorkBuddy internal project data
 .workbuddy/
+
+# CPA server upload directory (never commit to GitHub)
+deploy-cpa/
